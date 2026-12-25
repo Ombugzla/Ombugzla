@@ -1,4 +1,22 @@
 ## Hi there 👋
+- Im Sam ;
+-
+- hi
+```js
+  {
+innit ();
+name : "cj" ;
+id: 578,
+school: "jkuat",
+skills: {"cpp", "C" , "java" , "html"}
+}
+```
+```sh
+echo -c "hello world"
+```
+```py
+def mywork():
+let work =  code
 
 <!--
 **Ombugzla/Ombugzla** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
